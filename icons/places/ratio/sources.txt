@@ -3,7 +3,8 @@ Ratio Places
 dark/ and light/ contain matching blue folder icons. Both use tone 0 for
 the front and tone -2 for the back. The motifs have about 4:1 contrast.
 
-The finished SVGs are distributed under CC BY-SA 4.0.
+The finished SVGs are distributed under CC BY-SA 4.0, excluding the
+Obsidian and VeraCrypt marks. See their respective motif notes below.
 https://creativecommons.org/licenses/by-sa/4.0/
 
 Folder body
@@ -51,10 +52,30 @@ folder-private.svg  square-lock-02
 folder-projects.svg  drawing-compass
 folder-publicshare.svg  share-08
 folder-repos.svg  workflow-circle-06
+folder-screenshot.svg  scan-image
 folder-screencast.svg  tv-minimal-play
 folder-temp.svg  hourglass
 folder-templates.svg  copy-plus
 folder-user.svg  user
 folder-videos.svg  video-02
+folder-wallpapers.svg  wallpaper
 user-desktop.svg  computer
 user-home.svg  home-03
+
+NixOS motif
+Nix Snowflake by Tim Cuthbertson, CC BY.
+https://github.com/NixOS/nixos-artwork/blob/master/logo/README.md#license
+Original SVG: sources/nixos/nixos_logo_icon_170910.svg
+The logo in folder-nix.svg was recolored to one color and resized.
+
+Obsidian motif
+The Obsidian mark is a trademark of Obsidian.
+https://obsidian.md/brand
+The mark was extracted from the black wordmark SVG and is saved as
+sources/obsidian/obsidian-mark.svg. The mark in folder-obsidian.svg
+was resized and recolored for the Ratio palettes.
+
+VeraCrypt motif
+Source: icons/applications/veracrypt.svg (VeraCrypt VC mark).
+The colored triangles were merged into one silhouette, resized and
+recolored for use in folder-veracrypt.svg.

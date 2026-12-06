@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="24 28 256 256">
+  <title>Ratio Light · Screenshots</title>
+  <desc>Ön yüz #2752B5 (0). Arka kapak #113899 (-2). Motif #A5C3FF. Ön yüze karşı 4.0028:1.</desc>
+  <!--
+    Ubuntu Yaru contributors — original folders.svg, CC BY-SA 4.0.
+    https://github.com/ubuntu/yaru/blob/master/icons/src/fullcolor/accented-full/places/folders.svg
+    https://creativecommons.org/licenses/by-sa/4.0/
+    Finished Ratio Places icon under CC BY-SA 4.0.
+    Motif: Hugeicons scan-image, Free Stroke Rounded, MIT.
+    https://hugeicons.com/icon/scan-image
+
+    MIT License
+
+    Copyright (c) 2025 Hugeicons
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE.
+  -->
+  <defs>
+    <clipPath clipPathUnits="userSpaceOnUse" id="clipPath10">
+      <use x="0" y="0" xlink:href="#g9" id="use10" />
+    </clipPath>
+    <filter id="filter2" x="-0.04114336" y="-0.07679821" width="1.0822867" height="1.1535964" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="3.8400482" id="feGaussianBlur2" />
+    </filter>
+    <filter id="filter24" x="-0.011142996" y="-0.012999857" width="1.022286" height="1.0259997" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="1.0400132" id="feGaussianBlur24" />
+    </filter>
+    <filter id="filter44" x="-0.04457198" y="-0.053105775" width="1.089144" height="1.1062116" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="4.1600525" id="feGaussianBlur44" />
+    </filter>
+  </defs>
+  <g id="g2129" display="inline">
+    <g id="g14" display="inline">
+      <path d="m 78.990353,61.996445 c -35.368527,-1e-6 -38.992184,3.625159 -38.992184,38.921875 v 16 l -4.3e-5,98.15736 c -1.5e-5,35.29673 3.624067,39.09291 38.992184,38.91992 h 73.00782 73.00586 c 35.36811,0.17299 38.99413,-3.62319 38.99414,-38.91992 l 4e-5,-98.15736 c 10e-6,-35.29672 -3.62561,-38.919919 -38.99414,-38.919919 h -74.00588 c -11.00075,0 -11.00075,-6.24e-4 -18.77818,-7.778176 l -0.4456,-0.445607 c -7.77805,-7.778173 -7.77893,-7.778173 -18.77818,-7.778173 z" id="path2-6-2" display="inline" overflow="visible" opacity="0.2" fill="#000000" fill-opacity="1" filter="url(#filter24)" enable-background="accumulate" />
+      <path d="m 78.990352,63.996533 c -35.368527,-0.0011 -38.992184,3.625159 -38.992184,38.921877 v 16 l -4.2e-5,94.15732 c -1.6e-5,35.29673 3.624067,39.09291 38.992184,38.91992 h 73.00782 73.00586 c 35.36811,0.173 38.99413,-3.62319 38.99414,-38.91992 l 4e-5,-94.15732 c 10e-6,-35.296713 -3.62561,-38.919923 -38.99414,-38.919923 h -73.31711 c -10.38776,0 -12.15249,-0.37096 -20.81613,-7.302061 l -0.80682,-0.645474 c -9.50049,-7.600602 -11.29445,-8.053225 -22.95739,-8.053575 z" id="path2-7" display="inline" overflow="visible" opacity="0.2" fill="#000000" fill-opacity="1" filter="url(#filter44)" enable-background="accumulate" />
+    </g>
+    <g id="g6" display="inline" fill="#00ff03" fill-opacity="1">
+      <path d="m 78.990353,59.996507 c -35.368527,-0.0011 -38.992184,3.625159 -38.992184,38.921877 v 15.999996 l -4.3e-5,98.15736 c -1.5e-5,35.29673 3.624067,39.09291 38.992184,38.91992 h 73.00782 73.00586 c 35.36811,0.17299 38.99413,-3.62319 38.99414,-38.91992 l 4e-5,-98.15736 c 10e-6,-35.29671 -3.62561,-38.919919 -38.99414,-38.919919 h -73.31711 c -10.38776,0 -12.15249,-0.37096 -20.81613,-7.302061 l -0.80682,-0.645474 c -9.50049,-7.600604 -11.29445,-8.053225 -22.95739,-8.053575 z" id="path2" display="inline" overflow="visible" fill="#113899" fill-opacity="1" enable-background="accumulate" />
+    </g>
+    <g id="g3" display="inline">
+      <path d="M 78.991057,59.996597 C 43.62253,59.995497 39.998873,63.621756 39.998873,98.918474 v 15.999996 l -4.3e-5,98.15736 c -1.5e-5,35.29673 3.624067,39.09291 38.992184,38.91992 h 73.007816 73.00586 c 35.36811,0.17299 38.99413,-3.62319 38.99414,-38.91992 l 4e-5,-98.15736 c 10e-6,-35.29671 -3.62561,-38.919919 -38.99414,-38.919919 h -73.31711 c -10.38776,0 -12.15249,-0.37096 -20.81613,-7.302061 l -0.80682,-0.645474 c -9.50049,-7.600604 -11.29445,-8.053225 -22.95739,-8.053575 z" id="path2-9" display="inline" overflow="visible" opacity="0.35" fill="#113899" fill-opacity="1" enable-background="accumulate" />
+    </g>
+    <g id="g10" clip-path="url(#clipPath10)" display="inline" enable-background="new">
+      <g id="g9">
+        <path d="m 78.99106,59.996598 c -35.36853,-0.0011 -38.992187,3.625161 -38.992187,38.921881 v 15.999991 l -4.3e-5,98.15736 c -1.5e-5,35.29673 3.624067,39.09291 38.99218,38.91992 h 73.00782 73.00586 c 35.36811,0.17299 38.99413,-3.62319 38.99414,-38.91992 l 4e-5,-98.15736 c 10e-6,-35.296711 -3.62561,-38.919921 -38.99414,-38.919921 h -73.31711 c -10.38776,0 -12.15249,-0.37096 -20.81613,-7.30206 l -0.80682,-0.64547 c -9.50049,-7.600606 -11.29445,-8.053227 -22.95739,-8.053577 z" id="path2-9-9" display="inline" overflow="visible" opacity="0.68" fill="#011D74" fill-opacity="0" enable-background="accumulate" />
+        <path d="m 155.68686,91.99641 c -15.8425,-1.2e-5 -17.11814,0.34778 -20.81641,3.302813 l -0.80664,0.644531 c -10.0784,8.052956 -10.0784,8.052956 -22.95703,8.052736 l -32.11572,0.002 c -34.901382,0 -38.893062,3.52931 -38.992187,37.53906 l -4.3e-5,71.53632 c -2.48e-4,35.29673 3.624065,39.09487 38.992187,38.92188 h 73.007813 73.00586 c 34.90234,0.17071 38.8929,-3.52505 38.99218,-37.54297 10e-4,-0.45397 0.002,-0.91408 0.002,-1.37891 l 4e-5,-82.15554 c 2.4e-4,-35.296713 -3.62561,-38.921845 -38.99414,-38.92187 z" id="path7-6" display="inline" overflow="visible" opacity="0.68" fill="#011D74" fill-opacity="1" filter="url(#filter2)" enable-background="accumulate" />
+      </g>
+    </g>
+    <g id="g5" display="inline" fill="#00ff03" fill-opacity="1" enable-background="new">
+      <path d="m 155.68608,91.998428 c -15.8425,-1.2e-5 -17.11814,0.34778 -20.81641,3.302813 l -0.80664,0.644531 c -10.0784,8.052958 -10.0784,8.052958 -22.95703,8.052738 l -32.115723,0.002 c -34.901382,0 -38.893062,3.52931 -38.992187,37.53906 l -4.3e-5,71.53632 c -2.48e-4,35.29673 3.624065,39.09487 38.992187,38.92188 h 73.007816 73.00586 c 34.90234,0.17071 38.8929,-3.52505 38.99218,-37.54297 0.001,-0.45397 0.002,-0.91408 0.002,-1.37891 l 4e-5,-82.15554 c 2.4e-4,-35.296715 -3.62561,-38.921847 -38.99414,-38.921872 z" id="path7" display="inline" overflow="visible" fill="#2752B5" fill-opacity="1" enable-background="accumulate" />
+    </g>
+    <g id="g4" display="inline" enable-background="new">
+      <path d="m 155.68686,91.99641 c -15.8425,-1e-5 -17.11814,0.34778 -20.81641,3.30281 l -0.80664,0.64453 c -10.0784,8.05296 -10.0784,8.05296 -22.95703,8.05274 l -32.115722,0.002 c -34.901382,0 -38.893062,3.52931 -38.992187,37.53906 l -4.3e-5,71.53632 c -2.48e-4,35.29673 3.624065,39.09487 38.99219,38.92188 h 73.007812 73.00586 c 34.90234,0.17071 38.8929,-3.52505 38.99218,-37.54297 10e-4,-0.45397 0.002,-0.91408 0.002,-1.37891 l 4e-5,-82.15554 c 2.4e-4,-35.29671 -3.62561,-38.92184 -38.99414,-38.92187 z" id="path7-0" display="inline" overflow="visible" opacity="0.15" fill="#2752B5" fill-opacity="1" enable-background="accumulate" />
+    </g>
+    <g id="g11" display="inline" enable-background="new">
+      <path d="m 155.68559,91.998428 c -15.8425,-1e-5 -17.11814,0.347698 -20.81641,3.302734 l -0.80664,0.644531 c -10.07839,8.052957 -10.0784,8.052957 -22.95703,8.052737 l -32.115233,0.002 c -34.901385,0 -38.893062,3.52931 -38.992187,37.53906 v 2 c 0.09912,-34.00975 4.090802,-37.53906 38.992187,-37.53906 l 33.115723,-0.002 c 12.87863,2.2e-4 12.87863,2.1e-4 22.95703,-8.052737 l 0.80664,-0.64453 c 3.69827,-2.955031 4.97391,-3.302747 20.81641,-3.302736 h 68.31787 c 35.36619,0 38.9939,3.623876 38.99414,38.914063 v -1.99219 c 0,-35.296714 -3.62561,-38.921873 -38.99414,-38.921873 z" id="path14" display="inline" overflow="visible" opacity="0.2" fill="#325FC3" fill-opacity="1" enable-background="accumulate" />
+      <path d="m 39.998126,211.07587 v 2 c 0,35.29673 3.624067,39.09487 38.992184,38.92188 h 73.00782 73.00586 c 35.36811,0.17299 38.99414,-3.62515 38.99414,-38.92188 v -2 c 0,35.29673 -3.62603,39.09487 -38.99414,38.92188 H 151.99813 78.99031 C 43.622193,250.17074 39.998126,246.3726 39.998126,211.07587 Z" id="rect4158-6" color="#000000" display="inline" overflow="visible" visibility="visible" opacity="0.60" fill="#062B8A" fill-opacity="1" fill-rule="nonzero" stroke="none" stroke-width="1" enable-background="accumulate" />
+      <path d="m 78.990353,59.996602 c -35.368527,-0.0011 -38.992184,3.625163 -38.992184,38.921882 v 1.999996 c 0,-35.296714 3.623657,-38.922978 38.992184,-38.921878 h 28.117187 c 11.66294,3.5e-4 13.45654,0.454087 22.95703,8.054687 l 0.80664,0.644531 c 8.66364,6.931101 10.42865,7.302731 20.81641,7.302731 h 73.31641 c 35.36853,0 38.99414,3.62322 38.99414,38.919929 v -2 c 0,-35.296719 -3.62561,-38.919929 -38.99414,-38.919929 h -73.31641 c -10.38776,0 -12.15277,-0.37163 -20.81641,-7.302731 l -0.80664,-0.644531 c -9.50049,-7.6006 -11.29409,-8.054337 -22.95703,-8.054687 z" id="path45" display="inline" overflow="visible" opacity="0.3" fill="#1C45A7" fill-opacity="1" enable-background="accumulate" />
+    </g>
+  </g>
+  <g transform="translate(24 28)">
+    <g transform="translate(128 142) scale(5.4) translate(-12 -12)"
+       fill="none" stroke="#A5C3FF" stroke-width="1.9"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M8 21C7.07069 21 6.60603 21 6.21964 20.9231C4.63288 20.6075 3.39249 19.3671 3.07686 17.7804C3 17.394 3 16.9293 3 16M16 21C16.9293 21 17.394 21 17.7804 20.9231C19.3671 20.6075 20.6075 19.3671 20.9231 17.7804C21 17.394 21 16.9293 21 16M8 3C7.07069 3 6.60603 3 6.21964 3.07686C4.63288 3.39249 3.39249 4.63288 3.07686 6.21964C3 6.60603 3 7.07069 3 8M16 3C16.9293 3 17.394 3 17.7804 3.07686C19.3671 3.39249 20.6075 4.63288 20.9231 6.21964C21 6.60603 21 7.07069 21 8" />
+      <path d="M13 7H11C9.11438 7 8.17157 7 7.58579 7.58579C7 8.17157 7 9.11438 7 11V13C7 14.8856 7 15.8284 7.58579 16.4142C8.17157 17 9.11438 17 11 17H13C14.8856 17 15.8284 17 16.4142 16.4142C17 15.8284 17 14.8856 17 13V11C17 9.11438 17 8.17157 16.4142 7.58579C15.8284 7 14.8856 7 13 7Z" />
+      <path d="M7.00012 12.4426C10.738 9.74228 13.3362 13.3922 15.6294 16.5" />
+    </g>
+  </g>
+</svg>
