@@ -1,16 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="24 28 256 256">
-  <title>Ratio Dark · Git</title>
+  <title>Ratio Dark · Notes</title>
   <desc>Ön yüz #6C8EB4 (0). Arka kapak #527398 (-2). Motif #0F2F4F. Ön yüze karşı 4.0043:1.</desc>
   <!--
-    SPDX-License-Identifier: GPL-3.0-only
-    Adapted for Ratio Places on 2026-12-06. Recolored the Yaru body and
-    resized and recolored the MoreWaita motif.
     Ubuntu Yaru contributors — original folders.svg, CC BY-SA 4.0.
     https://github.com/ubuntu/yaru/blob/master/icons/src/fullcolor/accented-full/places/folders.svg
     https://creativecommons.org/licenses/by-sa/4.0/
-    MoreWaita vector glyph, originally GPL-3.0-only.
-    https://github.com/somepaulo/MoreWaita/blob/4cc08e84c77a3ebc5c20026282df93f67b5b44df/scalable/places/folder-git.svg
-    https://www.gnu.org/licenses/gpl-3.0.html
+    Finished Ratio Places icon under CC BY-SA 4.0.
+    Motif: Hugeicons note-01, Free Stroke Rounded, MIT.
+    https://hugeicons.com/icon/note-01
+
+    MIT License
+
+    Copyright (c) 2025 Hugeicons
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE.
   -->
   <defs>
     <clipPath clipPathUnits="userSpaceOnUse" id="clipPath10">
@@ -56,6 +75,12 @@
     </g>
   </g>
   <g transform="translate(24 28)">
-    <path d="m 50.636178,59.983963 -1.931635,2.576038 6.789801,5.089207 c -0.385423,1.167885 -0.328286,2.481617 0.264048,3.668379 0.562386,1.110573 1.535618,1.965443 2.704918,2.379573 v 8.910043 c -0.185572,0.06478 -0.374796,0.13814 -0.554814,0.227899 -2.385021,1.190392 -3.353117,4.091947 -2.162678,6.477029 1.190403,2.385043 4.09044,3.35307 6.475458,2.162678 2.390664,-1.193234 3.354655,-4.090449 2.16425,-6.475459 -0.555905,-1.1138 -1.531515,-1.969791 -2.706491,-2.381146 l 0.0063,-8.911613 c 0.185576,-0.06478 0.374162,-0.137797 0.548529,-0.224755 0.179996,-0.08984 0.354144,-0.191723 0.517094,-0.301769 l 7.115145,5.343825 c -0.369207,1.189041 -0.270508,2.48264 0.279765,3.599223 1.190404,2.385035 4.090374,3.354674 6.475458,2.164249 2.390657,-1.193201 3.354658,-4.090424 2.164249,-6.475458 -1.19044,-2.385091 -4.084801,-3.35745 -6.475458,-2.164249 -0.17442,0.0871 -0.346,0.194051 -0.509235,0.30334 l -7.115146,-5.343825 c 0.374787,-1.191832 0.271086,-2.482966 -0.287623,-3.602366 -1.19044,-2.385082 -4.086369,-3.357459 -6.47703,-2.164248 -0.159791,0.07976 -0.310511,0.169607 -0.457368,0.264048 z" fill="#0F2F4F" fill-rule="nonzero" transform="translate(-46.000 -61.625) scale(2.71875)" />
+    <g transform="translate(128 142) scale(5.4) translate(-12 -12)"
+       fill="none" stroke="#0F2F4F" stroke-width="1.9"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M16.5 2V5M7.5 2V5M12 2V5" />
+      <path d="M13 3.5H11C7.70017 3.5 6.05025 3.5 5.02513 4.52513C4 5.55025 4 7.20017 4 10.5V15C4 18.2998 4 19.9497 5.02513 20.9749C6.05025 22 7.70017 22 11 22H13C16.2998 22 17.9497 22 18.9749 20.9749C20 19.9497 20 18.2998 20 15V10.5C20 7.20017 20 5.55025 18.9749 4.52512C17.9497 3.5 16.2998 3.5 13 3.5Z" />
+      <path d="M8 15H12M8 11H16" />
+    </g>
   </g>
 </svg>

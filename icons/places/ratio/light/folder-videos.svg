@@ -5,6 +5,31 @@
     Ubuntu Yaru contributors — original folders.svg, CC BY-SA 4.0.
     https://github.com/ubuntu/yaru/blob/master/icons/src/fullcolor/accented-full/places/folders.svg
     https://creativecommons.org/licenses/by-sa/4.0/
+    Finished Ratio Places icon under CC BY-SA 4.0.
+    Motif: Hugeicons video-02, Free Stroke Rounded, MIT.
+    https://hugeicons.com/icon/video-02
+
+    MIT License
+
+    Copyright (c) 2025 Hugeicons
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE.
   -->
   <defs>
     <clipPath clipPathUnits="userSpaceOnUse" id="clipPath10">
@@ -49,7 +74,13 @@
       <path d="m 78.990353,59.996602 c -35.368527,-0.0011 -38.992184,3.625163 -38.992184,38.921882 v 1.999996 c 0,-35.296714 3.623657,-38.922978 38.992184,-38.921878 h 28.117187 c 11.66294,3.5e-4 13.45654,0.454087 22.95703,8.054687 l 0.80664,0.644531 c 8.66364,6.931101 10.42865,7.302731 20.81641,7.302731 h 73.31641 c 35.36853,0 38.99414,3.62322 38.99414,38.919929 v -2 c 0,-35.296719 -3.62561,-38.919929 -38.99414,-38.919929 h -73.31641 c -10.38776,0 -12.15277,-0.37163 -20.81641,-7.302731 l -0.80664,-0.644531 c -9.50049,-7.6006 -11.29409,-8.054337 -22.95703,-8.054687 z" id="path45" display="inline" overflow="visible" opacity="0.3" fill="#1C45A7" fill-opacity="1" enable-background="accumulate" />
     </g>
   </g>
-  <g id="g932" fill="#A5C3FF" fill-opacity="1">
-    <path d="m 103.9996,134.00041 v 76 h 6 v -6.00391 h 8 v 6.00391 h 6 56 6 v -6.00391 h 8 v 6.00391 h 6 v -76 h -6 v 5.83398 h -8 v -5.83398 h -6 -56 -6 v 5.83398 h -8 v -5.83398 z m 20,6 h 56 v 29 h -56 z m -14,5.66602 h 8 v 5.83398 h -8 z m 76,0 h 8 v 5.83398 h -8 z m -76,11.66601 h 8 v 5.83399 h -8 z m 76,0 h 8 v 5.83399 h -8 z m -76,11.66602 h 8 v 5.83398 h -8 z m 76,0 h 8 v 5.83398 h -8 z m -62,6.00195 h 56 v 29 h -56 z m -14,5.66406 h 8 v 5.83399 h -8 z m 76,0 h 8 v 5.83399 h -8 z m -76,11.66602 h 8 v 5.83398 h -8 z m 76,0 h 8 v 5.83398 h -8 z" id="path870" display="inline" fill="#A5C3FF" fill-opacity="1" fill-rule="evenodd" enable-background="new" />
+  <g transform="translate(24 28)">
+    <g transform="translate(128 142) scale(5.4) translate(-12 -12)"
+       fill="none" stroke="#A5C3FF" stroke-width="1.9"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M11 8L13 8" stroke-linecap="round" />
+      <path d="M2 11C2 7.70017 2 6.05025 3.02513 5.02513C4.05025 4 5.70017 4 9 4H10C13.2998 4 14.9497 4 15.9749 5.02513C17 6.05025 17 7.70017 17 11V13C17 16.2998 17 17.9497 15.9749 18.9749C14.9497 20 13.2998 20 10 20H9C5.70017 20 4.05025 20 3.02513 18.9749C2 17.9497 2 16.2998 2 13V11Z" />
+      <path d="M17 8.90585L17.1259 8.80196C19.2417 7.05623 20.2996 6.18336 21.1498 6.60482C22 7.02628 22 8.42355 22 11.2181V12.7819C22 15.5765 22 16.9737 21.1498 17.3952C20.2996 17.8166 19.2417 16.9438 17.1259 15.198L17 15.0941" stroke-linecap="round" />
+    </g>
   </g>
 </svg>

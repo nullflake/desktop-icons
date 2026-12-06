@@ -5,8 +5,31 @@
     Ubuntu Yaru contributors — original folders.svg, CC BY-SA 4.0.
     https://github.com/ubuntu/yaru/blob/master/icons/src/fullcolor/accented-full/places/folders.svg
     https://creativecommons.org/licenses/by-sa/4.0/
-    Projects glyph from GNOME Adwaita 51.0. CC BY-SA 3.0 US or LGPL v3.
-    https://gitlab.gnome.org/GNOME/adwaita-icon-theme
+    Finished Ratio Places icon under CC BY-SA 4.0.
+    Motif: Hugeicons drawing-compass, Free Stroke Rounded, MIT.
+    https://hugeicons.com/icon/drawing-compass
+
+    MIT License
+
+    Copyright (c) 2025 Hugeicons
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE.
   -->
   <defs>
     <clipPath clipPathUnits="userSpaceOnUse" id="clipPath10">
@@ -52,11 +75,14 @@
     </g>
   </g>
   <g transform="translate(24 28)">
-    <g transform="translate(128 144) scale(2.75) translate(-64 -80.5)">
-      <g fill="none" stroke="#A5C3FF">
-        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3.999732" d="m55.999998 93.98437 21.999998-21.999997v21.999998zM50 83.984374h5.999998l10.69922-10.695311c1.671873-1.671876 1.671873-4.382813 0-6.054687-1.671877-1.644532-4.359377-1.617187-6 .054687l-10.695312 10.69531zm0 0" />
-        <path stroke-width="2.52839058648" d="m72.999997 82.984372-6 6h6zm0 0" />
-      </g>
+    <g transform="translate(128 142) scale(5.4) translate(-12 -12)"
+       fill="none" stroke="#A5C3FF" stroke-width="1.9"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M10 10L5 22M14 10L19 22" stroke-linecap="round" stroke-linejoin="round" />
+      <path d="M12 4L12 2" stroke-linecap="round" stroke-linejoin="round" />
+      <circle cx="12" cy="7" r="3" />
+      <path d="M3 13C4.99073 16.0242 8.27968 18 12 18C15.7203 18 19.0093 16.0242 21 13" stroke-linecap="round" />
+      <path d="M12 17V19" stroke-linecap="round" stroke-linejoin="round" />
     </g>
   </g>
 </svg>

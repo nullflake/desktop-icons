@@ -1,16 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="24 28 256 256">
-  <title>Ratio Dark · NixOS</title>
+  <title>Ratio Dark · Temp</title>
   <desc>Ön yüz #6C8EB4 (0). Arka kapak #527398 (-2). Motif #0F2F4F. Ön yüze karşı 4.0043:1.</desc>
   <!--
-    SPDX-License-Identifier: GPL-3.0-only
-    Adapted for Ratio Places on 2026-12-06. Recolored the Yaru body and
-    resized and recolored the MoreWaita motif.
     Ubuntu Yaru contributors — original folders.svg, CC BY-SA 4.0.
     https://github.com/ubuntu/yaru/blob/master/icons/src/fullcolor/accented-full/places/folders.svg
     https://creativecommons.org/licenses/by-sa/4.0/
-    MoreWaita vector glyph, originally GPL-3.0-only.
-    https://github.com/somepaulo/MoreWaita/blob/4cc08e84c77a3ebc5c20026282df93f67b5b44df/scalable/places/folder-nix.svg
-    https://www.gnu.org/licenses/gpl-3.0.html
+    Finished Ratio Places icon under CC BY-SA 4.0.
+    Motif: Hugeicons hourglass, Free Stroke Rounded, MIT.
+    https://hugeicons.com/icon/hourglass
+
+    MIT License
+
+    Copyright (c) 2025 Hugeicons
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE.
   -->
   <defs>
     <clipPath clipPathUnits="userSpaceOnUse" id="clipPath10">
@@ -56,6 +75,13 @@
     </g>
   </g>
   <g transform="translate(24 28)">
-    <path d="m 67.947745,81.979576 8.98776,-15.565636 2.09845,3.557099 -2.42224,4.1688 4.81057,0.01265 1.02521,1.777446 -1.0469,1.817893 -6.8474,-0.02155 -2.460923,4.242486 z m -0.701273,-12.478968 -17.974052,-8.67e-4 2.031305,-3.59578 4.821387,0.01331 -2.394294,-4.172403 1.026609,-1.776564 2.097931,-0.0023 3.404947,5.940805 4.90456,0.0099 z m 3.956933,6.070233 -8.986291,-15.566445 4.129751,-0.03876 2.399147,4.182183 2.416213,-4.159827 2.051967,8e-4 1.050883,1.815687 -3.442383,5.919183 2.443713,4.252488 z m -10.461564,6.820482 17.974124,8.67e-4 -2.03138,3.595855 -4.821387,-0.01339 2.394437,4.172403 -1.02675,1.776638 -2.09786,0.0023 -3.404947,-5.940804 -4.904559,-0.01001 z m -0.689432,-12.44286 -8.987907,15.565563 -2.098446,-3.557099 2.422239,-4.1688 -4.810577,-0.01265 -1.025213,-1.777446 1.046907,-1.817894 6.847397,0.02155 2.460921,-4.242486 z m -3.243527,6.41197 8.986216,15.566446 -4.12975,0.03876 -2.399074,-4.182181 -2.416284,4.159828 -2.051896,-8e-4 -1.050876,-1.815687 3.442377,-5.919183 -2.443713,-4.252488 z" fill="#0F2F4F" fill-rule="evenodd" transform="translate(-27.676 -39.865) scale(2.43243)" />
+    <g transform="translate(128 142) scale(5.4) translate(-12 -12)"
+       fill="none" stroke="#0F2F4F" stroke-width="1.9"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M4 3H20" />
+      <path d="M5.5 3V5.03039C5.5 6.27227 6.07682 7.4437 7.06116 8.20089L12 12L16.9388 8.20089C17.9232 7.44371 18.5 6.27227 18.5 5.03039V3" />
+      <path d="M5.5 21V18.9696C5.5 17.7277 6.07682 16.5563 7.06116 15.7991L12 12L16.9388 15.7991C17.9232 16.5563 18.5 17.7277 18.5 18.9696V21" />
+      <path d="M4 21H20" />
+    </g>
   </g>
 </svg>

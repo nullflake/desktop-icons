@@ -1,10 +1,35 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="256" height="256" viewBox="24 28 256 256">
-  <title>Ratio Dark · Public</title>
+  <title>Ratio Dark · Public Share</title>
   <desc>Ön yüz #6C8EB4 (0). Arka kapak #527398 (-2). Motif #0F2F4F. Ön yüze karşı 4.0043:1.</desc>
   <!--
     Ubuntu Yaru contributors — original folders.svg, CC BY-SA 4.0.
     https://github.com/ubuntu/yaru/blob/master/icons/src/fullcolor/accented-full/places/folders.svg
     https://creativecommons.org/licenses/by-sa/4.0/
+    Finished Ratio Places icon under CC BY-SA 4.0.
+    Motif: Hugeicons share-08, Free Stroke Rounded, MIT.
+    https://hugeicons.com/icon/share-08
+
+    MIT License
+
+    Copyright (c) 2025 Hugeicons
+
+    Permission is hereby granted, free of charge, to any person obtaining a copy
+    of this software and associated documentation files (the "Software"), to deal
+    in the Software without restriction, including without limitation the rights
+    to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+    copies of the Software, and to permit persons to whom the Software is
+    furnished to do so, subject to the following conditions:
+
+    The above copyright notice and this permission notice shall be included in all
+    copies or substantial portions of the Software.
+
+    THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+    IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+    FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+    AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+    LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+    OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+    SOFTWARE.
   -->
   <defs>
     <clipPath clipPathUnits="userSpaceOnUse" id="clipPath10">
@@ -49,11 +74,14 @@
       <path d="m 78.990353,59.996602 c -35.368527,-0.0011 -38.992184,3.625163 -38.992184,38.921882 v 1.999996 c 0,-35.296714 3.623657,-38.922978 38.992184,-38.921878 h 28.117187 c 11.66294,3.5e-4 13.45654,0.454087 22.95703,8.054687 l 0.80664,0.644531 c 8.66364,6.931101 10.42865,7.302731 20.81641,7.302731 h 73.31641 c 35.36853,0 38.99414,3.62322 38.99414,38.919929 v -2 c 0,-35.296719 -3.62561,-38.919929 -38.99414,-38.919929 h -73.31641 c -10.38776,0 -12.15277,-0.37163 -20.81641,-7.302731 l -0.80664,-0.644531 c -9.50049,-7.6006 -11.29409,-8.054337 -22.95703,-8.054687 z" id="path45" display="inline" overflow="visible" opacity="0.3" fill="#5F80A6" fill-opacity="1" enable-background="accumulate" />
     </g>
   </g>
-  <g id="g337" fill="#0F2F4F" fill-opacity="1">
-    <g id="g583" transform="translate(3.998)" display="inline" fill="#0F2F4F" fill-opacity="1" enable-background="new">
-      <path d="m 172,128.00041 a 16,16 0 0 0 -16,16 16,16 0 0 0 0.60156,4.34375 16,16 0 0 0 2.6836,5.36718 16,16 0 0 0 12.71484,6.28907 16,16 0 0 0 16,-16 16,16 0 0 0 -16,-16 z m 0,6 c 5.59392,0 10,4.40608 10,10 0,5.59392 -4.40608,10 -10,10 -2.86398,0 -5.4172,-1.15521 -7.22656,-3.03321 -1.38331,-1.43577 -2.33092,-3.29479 -2.65235,-5.38281 C 162.04177,145.06911 162,144.54075 162,144.00041 c 0,-5.59392 4.40608,-10 10,-10 z" id="path571" display="inline" overflow="visible" vector-effect="none" fill="#0F2F4F" fill-opacity="1" fill-rule="evenodd" enable-background="accumulate" stop-color="#000000" stop-opacity="1" />
-      <path d="m 172,184.00041 a 16,16 0 0 0 -12.71484,6.28711 16,16 0 0 0 -2.6836,5.36718 16,16 0 0 0 -0.60156,4.34571 16,16 0 0 0 16,16 16,16 0 0 0 16,-16 16,16 0 0 0 -16,-16 z m 0,6 c 5.59392,0 10,4.40608 10,10 0,5.59392 -4.40608,10 -10,10 -5.59392,0 -10,-4.40608 -10,-10 0,-0.54061 0.0417,-1.07042 0.12109,-1.58594 0.32159,-2.08797 1.27088,-3.94519 2.6543,-5.38086 1.80933,-1.87766 4.36091,-3.0332 7.22461,-3.0332 z" id="path572" display="inline" overflow="visible" vector-effect="none" fill="#0F2F4F" fill-opacity="1" fill-rule="evenodd" enable-background="new" stop-color="#000000" stop-opacity="1" />
-      <path d="m 155.65625,155.5258 c -1.15942,-1.64391 -2.06405,-3.45332 -2.68359,-5.36719 l -24.25782,12.12891 a 16,16 0 0 0 -2.95507,-2.9668 16,16 0 0 0 -3.62305,-2.09766 16,16 0 0 0 -4.04297,-1.08593 A 16,16 0 0 0 116,156.00041 16,16 0 0 0 104.68555,160.68595 16,16 0 0 0 100,171.99845 a 16,16 0 0 0 16,16 16,16 0 0 0 12.71484,-6.28711 l 24.25782,12.12891 c 0.61954,-1.91387 1.52417,-3.72328 2.68359,-5.36719 l -24.25781,-12.1289 a 16,16 0 0 0 0.45117,-2.15039 16,16 0 0 0 0.15039,-2.19336 16,16 0 0 1 0,-0.002 16,16 0 0 0 -0.15039,-2.1914 16,16 0 0 0 -0.45117,-2.15235 z M 116,161.99845 c 2.86398,0 5.4172,1.15521 7.22656,3.03321 1.38331,1.43577 2.33092,3.29479 2.65235,5.38281 0.0793,0.51528 0.12109,1.04364 0.12109,1.58398 -1.5e-4,0.53959 -0.0418,1.07136 -0.12109,1.58594 -0.0804,0.52199 -0.19964,1.02937 -0.35547,1.51953 -0.46696,1.47104 -1.25939,2.78646 -2.29688,3.86328 -1.80936,1.878 -4.36258,3.03321 -7.22656,3.03321 -3.4962,0 -6.52805,-1.72041 -8.31055,-4.37696 -0.17794,-0.26516 -0.34383,-0.54119 -0.49609,-0.82421 -0.30467,-0.56657 -0.55764,-1.17012 -0.75,-1.79883 -0.28846,-0.94345 -0.44307,-1.95194 -0.44336,-3 0,0 0,-0.002 0,-0.002 0,-1.04819 0.15512,-2.05444 0.44336,-2.99804 0.19222,-0.62885 0.44543,-1.23213 0.75,-1.79883 0.1522,-0.28309 0.3182,-0.55899 0.49609,-0.82422 1.7825,-2.65655 4.81435,-4.37891 8.31055,-4.37891 z" id="path583" display="inline" overflow="visible" vector-effect="none" fill="#0F2F4F" fill-opacity="1" stroke-linecap="square" enable-background="accumulate" stop-color="#000000" />
+  <g transform="translate(24 28)">
+    <g transform="translate(128 142) scale(5.4) translate(-12 -12)"
+       fill="none" stroke="#0F2F4F" stroke-width="1.9"
+       stroke-linecap="round" stroke-linejoin="round">
+      <path d="M21 6.5C21 8.15685 19.6569 9.5 18 9.5C16.3431 9.5 15 8.15685 15 6.5C15 4.84315 16.3431 3.5 18 3.5C19.6569 3.5 21 4.84315 21 6.5Z" />
+      <path d="M9 12C9 13.6569 7.65685 15 6 15C4.34315 15 3 13.6569 3 12C3 10.3431 4.34315 9 6 9C7.65685 9 9 10.3431 9 12Z" />
+      <path d="M21 17.5C21 19.1569 19.6569 20.5 18 20.5C16.3431 20.5 15 19.1569 15 17.5C15 15.8431 16.3431 14.5 18 14.5C19.6569 14.5 21 15.8431 21 17.5Z" />
+      <path d="M8.72852 10.7495L15.2285 7.75M8.72852 13.25L15.2285 16.2495" />
     </g>
   </g>
 </svg>

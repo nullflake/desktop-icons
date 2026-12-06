@@ -1,34 +1,42 @@
 Ratio Places
 
-dark/ and light/ contain the matching blue folder sets. Both use tone 0
-for the front, tone -2 for the back and a motif contrast of about 4:1.
+dark/ and light/ contain matching blue folder icons. Both use tone 0 for
+the front, tone -2 for the back and a motif contrast of about 4:1.
 
-Licenses for the finished SVGs in dark/ and light/
-GPL-3.0-only covers folder-git.svg, folder-nix.svg, folder-obsidian.svg
-and folder-private.svg. See ../../../LICENSES/GPL-3.0-only.txt.
-CC-BY-SA-4.0 covers the other SVGs, including folder-projects.svg.
+The finished SVGs are distributed under CC BY-SA 4.0.
 https://creativecommons.org/licenses/by-sa/4.0/
 
-Creative Commons lists GPLv3 as compatible with adaptations of CC BY-SA
-4.0 material. The original Yaru artwork is credited below under CC BY-SA 4.0.
-https://creativecommons.org/compatible-licenses/
-
-Folder body and standard Places motifs
+Folder body
 Ubuntu Yaru contributors, CC BY-SA 4.0
 https://github.com/ubuntu/yaru/blob/master/icons/src/fullcolor/accented-full/places/folders.svg
 Source sheet SHA-256: 454747d0e6401e44a96122bdfcca03a1abb13c942e7857d0af93e1742a37bb9e
 The original 256 px geometry was extracted and recolored.
-https://creativecommons.org/licenses/by-sa/4.0/
 
-Projects motif
-GNOME Project, Adwaita 51.0, Adwaita/scalable/places/folder-projects.svg
-The pencil and set square were resized and recolored under the upstream
-CC BY-SA 3.0 US license option.
-https://creativecommons.org/licenses/by-sa/3.0/us/
-https://www.gnome.org/
-https://gitlab.gnome.org/GNOME/adwaita-icon-theme/-/blob/51.0/COPYING
+Places motifs
+Hugeicons Free Stroke Rounded, MIT
+https://github.com/hugeicons/hugeicons/tree/main/packages/core-free-icons
+The motifs were resized and recolored, and stroke weights were adjusted.
+Each SVG includes the source icon name and the Hugeicons MIT notice.
 
-Git, NixOS, Obsidian and Private motifs
-MoreWaita, GPL-3.0-only
-https://github.com/somepaulo/MoreWaita/tree/4cc08e84c77a3ebc5c20026282df93f67b5b44df/scalable/places
-The foreground paths were resized and recolored.
+folder-ai.svg  ai-co-editing
+folder-archive.svg  archive-04
+folder-backup.svg  database-backup
+folder-cloud.svg  cloud-server
+folder-code.svg  code-xml
+folder-documents.svg  file-02
+folder-download.svg  download-01
+folder-games.svg  gamepad-01
+folder-music.svg  music-3
+folder-notes.svg  note-01
+folder-pictures.svg  image-02
+folder-private.svg  square-lock-02
+folder-projects.svg  drawing-compass
+folder-publicshare.svg  share-08
+folder-repos.svg  workflow-circle-06
+folder-screencast.svg  tv-minimal-play
+folder-temp.svg  hourglass
+folder-templates.svg  copy-plus
+folder-user.svg  user
+folder-videos.svg  video-02
+user-desktop.svg  computer
+user-home.svg  home-03
