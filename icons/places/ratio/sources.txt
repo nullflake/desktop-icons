@@ -1,7 +1,7 @@
 Ratio Places
 
 dark/ and light/ contain matching blue folder icons. Both use tone 0 for
-the front, tone -2 for the back and a motif contrast of about 4:1.
+the front and tone -2 for the back. The motifs have about 4:1 contrast.
 
 The finished SVGs are distributed under CC BY-SA 4.0.
 https://creativecommons.org/licenses/by-sa/4.0/
@@ -10,13 +10,14 @@ Folder body
 Ubuntu Yaru contributors, CC BY-SA 4.0
 https://github.com/ubuntu/yaru/blob/master/icons/src/fullcolor/accented-full/places/folders.svg
 Source sheet SHA-256: 454747d0e6401e44a96122bdfcca03a1abb13c942e7857d0af93e1742a37bb9e
-The original 256 px geometry was extracted and recolored.
+The original 256 px geometry was extracted and recolored. The plain
+folder.svg in each theme is the default folder icon.
 
 Places motifs
 Hugeicons Free Stroke Rounded, MIT
 https://github.com/hugeicons/hugeicons/tree/main/packages/core-free-icons
 The motifs were resized and recolored, and stroke weights were adjusted.
-Each SVG includes the source icon name and the Hugeicons MIT notice.
+Each SVG that uses a Hugeicons motif includes its source icon name and MIT notice.
 
 folder-ai.svg  ai-co-editing
 folder-archive.svg  archive-04
