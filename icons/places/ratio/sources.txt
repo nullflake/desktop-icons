@@ -10,14 +10,31 @@ Folder body
 Ubuntu Yaru contributors, CC BY-SA 4.0
 https://github.com/ubuntu/yaru/blob/master/icons/src/fullcolor/accented-full/places/folders.svg
 Source sheet SHA-256: 454747d0e6401e44a96122bdfcca03a1abb13c942e7857d0af93e1742a37bb9e
-The original 256 px geometry was extracted and recolored. The plain
-folder.svg in each theme is the default folder icon.
+The unmodified source sheet is saved as sources/yaru/folders.svg.
+The body comes from the Shape group (g2129) inside the folder clone
+source (g2133). The 256 px SVG uses viewBox="24 28 256 256" and keeps
+clipPath10 and filters filter2, filter24 and filter44.
+
+Use light/folder.svg or dark/folder.svg as the recoloring base. Keep
+the vector paths, layer order, opacity, clipping and filters, and
+change these fills by path ID.
+
+Path IDs                Tone   Light    Dark
+path7, path7-0             0   #2752B5  #6C8EB4
+path2, path2-9            -2   #113899  #527398
+path2-9-9, path7-6        -4   #011D74  #3B5B7E
+path14                    +1   #325FC3  #7A9CC3
+rect4158-6                -3   #062B8A  #46678B
+path45                    -1   #1C45A7  #5F80A6
+
+The plain folder.svg in each theme is also the default folder icon.
 
 Places motifs
 Hugeicons Free Stroke Rounded, MIT
 https://github.com/hugeicons/hugeicons/tree/main/packages/core-free-icons
 The motifs were resized and recolored, and stroke weights were adjusted.
 Each SVG that uses a Hugeicons motif includes its source icon name and MIT notice.
+The original SVGs are kept in sources/hugeicons/ under the MIT license.
 
 folder-ai.svg  ai-co-editing
 folder-archive.svg  archive-04
