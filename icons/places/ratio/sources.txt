@@ -4,7 +4,7 @@ dark/ and light/ contain matching blue folder icons. Both use tone 0 for
 the front and tone -2 for the back. The motifs have about 4:1 contrast.
 
 The finished SVGs are distributed under CC BY-SA 4.0, excluding the
-Obsidian mark. See the motif notes below.
+Obsidian, OpenAI, and Anthropic marks. See the motif notes below.
 https://creativecommons.org/licenses/by-sa/4.0/
 
 Folder body
@@ -46,6 +46,7 @@ folder-config.svg  settings-02
 folder-documents.svg  file-02
 folder-download.svg  download-01
 folder-games.svg  gamepad-01
+folder-local.svg  package-01
 folder-music.svg  music-3
 folder-notes.svg  note-01
 folder-pictures.svg  image-02
@@ -55,6 +56,7 @@ folder-publicshare.svg  share-08
 folder-repos.svg  workflow-circle-06
 folder-screenshot.svg  scan-image
 folder-screencast.svg  tv-minimal-play
+folder-ssh.svg  key-01
 folder-temp.svg  hourglass
 folder-templates.svg  copy-plus
 folder-user.svg  user
@@ -73,6 +75,24 @@ parallel gaps and rounded outer tips in the Ratio palettes.
 Obsidian motif
 The Obsidian mark is a trademark of Obsidian.
 https://obsidian.md/brand
-The mark was extracted from the black wordmark SVG and is saved as
-sources/obsidian/obsidian-mark.svg. The mark in folder-obsidian.svg
-was resized and recolored for the Ratio palettes.
+The three crystal paths in folder-obsidian.svg come from the official
+white-text, purple-mark lockup in sources/obsidian/obsidian-logo-text-white-purple.svg.
+The mark was resized and recolored for the Ratio palettes.
+
+OpenAI motif
+The ChatGPT Blossom is a mark of OpenAI.
+https://github.com/openai/openai-cookbook/blob/main/examples/voice_solutions/realtime_translation_guide/livekit-translation-demo/public/brand/chatgpt-blossom-black.svg
+Brand guidelines: https://openai.com/brand/
+Original SVG: sources/openai/chatgpt-blossom-black.svg
+The motif in folder-openai.svg was resized and recolored for the Ratio palettes.
+The straight bands are about 1.60 px wide when rendered at 48 × 48.
+The original 20.5-unit band plus an 8-unit matching stroke gives
+(20.5 + 8) × 0.3 × 48/256 = 1.60 px.
+
+Claude motif
+The Claude Spark is a mark of Anthropic.
+https://www.anthropic.com/press-kit
+Press kit asset: 3 Claude Spark/SVG/Claude Spark - Clay.svg
+Brand guidelines: https://www.anthropic.com/legal/trademark-guidelines
+Original SVG: sources/anthropic/Claude Spark - Clay.svg
+The motif in folder-claude.svg was resized and recolored for the Ratio palettes.

@@ -1,0 +1,12 @@
+Application icons
+
+WhatsApp
+whatsapp.svg is the unmodified green digital glyph from Meta's WhatsApp brand pack.
+Source: https://www.meta.com/brand/resources/whatsapp/whatsapp-brand/
+Asset in brand pack: 01_Glyph/01_Digital RGB/03_SVG/Digital_Glyph_Green_RGB_2026.svg
+
+Swayimg
+Source: https://raw.githubusercontent.com/artemsen/swayimg/master/extra/icon_256.png
+Asset in upstream repository: extra/icon_256.png
+swayimg.svg embeds the original PNG and clips it to a rounded square
+with a 48 px radius on a 256 px canvas.
